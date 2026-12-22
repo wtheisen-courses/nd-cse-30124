@@ -14,7 +14,7 @@ owner edits. Install the same source as a container-bound script in:
 3. Enable the manifest in **Project Settings**, then replace it with
    `appsscript.json` from this directory.
 4. In **Project Settings > Script properties**, add `GITHUB_TOKEN` with a
-   fine-grained token restricted to the `wtheisen-courses/nd-cse-30124` repository and
+   fine-grained token restricted to the `wtheisen-courses/nd-cse-30124-website` repository and
    **Actions: write** permission.
 5. Run `setupPublisher` once and approve the requested Google permissions.
 6. Reload the spreadsheet. The owner will see **Website > Publish website now**.
