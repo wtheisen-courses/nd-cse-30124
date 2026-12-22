@@ -10,8 +10,8 @@
 
 const PUBLISHER_CONFIG = Object.freeze({
   ownerEmail: 'wtheisen@nd.edu',
-  githubOwner: 'wtheisen',
-  githubRepository: 'nd-cse-30124',
+  githubOwner: 'wtheisen-courses',
+  githubRepository: 'nd-cse-30124-website',
   githubWorkflow: 'build.yaml',
   githubRef: 'main',
   quietPeriodMs: 10 * 60 * 1000,
