@@ -32,7 +32,7 @@ module.exports = async function() {
     const numberStr = String(num).padStart(2, '0');
 
     let link = [3, 4, 6, 7, 8].includes(num)
-      ? `https://colab.research.google.com/github/wtheisen/nd-cse-30124-homeworks/blob/main/homeworks/homework${numberStr}/homework${numberStr}.ipynb`
+      ? `https://colab.research.google.com/github/wtheisen-courses/nd-cse-30124-assignments/blob/main/homeworks/homework${numberStr}/homework${numberStr}.ipynb`
       : a.link || '';
     const driveNotebook = link.match(/^https:\/\/drive\.google\.com\/file\/d\/([A-Za-z0-9_-]+)/);
     if (driveNotebook) link = `https://colab.research.google.com/drive/${driveNotebook[1]}`;
@@ -61,15 +61,15 @@ module.exports = async function() {
         10: 'https://canvas.nd.edu/courses/143676/assignments/511239'
       }[num] || '',
       previewBase: {
-        1: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework01/homework01',
-        2: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework02/homework02',
-        3: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework03/homework03',
-        4: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework04/homework04',
-        6: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework06/homework06',
-        7: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework07/homework07',
-        8: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework08/homework08',
-        9: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework09/homework09',
-        10: 'https://wtheisen.github.io/nd-cse-30124-homeworks/homeworks/homework10/homework10'
+        1: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework01/homework01',
+        2: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework02/homework02',
+        3: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework03/homework03',
+        4: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework04/homework04',
+        6: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework06/homework06',
+        7: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework07/homework07',
+        8: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework08/homework08',
+        9: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework09/homework09',
+        10: 'https://wtheisen-courses.github.io/nd-cse-30124-assignments/homeworks/homework10/homework10'
       }[num] || ''
     });
   }
