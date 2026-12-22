@@ -1,28 +1,50 @@
-# CSE 30124 — Introduction to Artificial Intelligence
+# CSE 30124: Introduction to Artificial Intelligence
 
-Source for [the course website](https://30124.williamtheisen.com/), built with Eleventy. Assignment documents and schedule entries come from the published spreadsheets configured in `config.json`.
+The public site for CSE 30124, [30124.williamtheisen.com](https://30124.williamtheisen.com/), built with Eleventy.
 
-## Assignment publishing standard
+## Changing what it says
 
-Use this workflow for future homework, practice packet, and exam releases:
+**The schedule, assignments, links, staff, room and office hours come from Bill's Editor.** Change them there (or in the
+course repo's `course.json` and the topics' `resources.csv`) and the site follows by itself within about fifteen minutes.
+Nothing is typed into this repo for that, and `src/_data/course.json` is written by the build: never edit it.
 
-- Link the course schedule to a website landing page, rather than directly to a document. Use the existing reading/homework styling, theme support, and navigation.
-- Homework notebook buttons should open a student copy in Colab (`#copy=true`). The homework data loader applies this to Colab links and converts Drive notebook links to Colab first. Keep the instructor's original as the source.
-- Practice packet Google Docs should offer a **Make a copy** button (`/copy`) and a separate embedded document preview (`/preview`). The assessment data loader generates both automatically for new scheduled packets. PDFs can be previewed and downloaded; they do not support the Google Docs copy prompt.
-- Include a readable embedded preview on each homework and practice packet landing page. For notebooks, generate and publish the student HTML previews in light and dark themes and register their base URL in `src/_data/homeworks.js`. Preview URLs are currently configured per homework; they are not generated automatically by this website.
-- Include the correct Canvas submission link where applicable, and verify its deadline. Packet submission links are configured in `src/_data/assessments.js`; a new packet needs its own verified Canvas URL.
-- Keep solutions in their own section on the landing page, with schedule solution links targeting `#solutions`. Solutions and exam review documents should open for reading, not force a student copy.
-- Add exam documents and solutions to the assignment spreadsheet only when authorized for release after the exam. A populated link is treated as released; the website does not enforce release dates. Until then, the exam landing page shows an availability message.
-- Before publishing, build with the current spreadsheet data, check the generated links, and verify the live landing page, copy prompt, preview, and submission destination. If a preview or submission link is not ready, report that explicitly rather than calling the release complete.
+| To change | Where |
+|---|---|
+| A date, a lecture, a due date, an exam | the course's schedule |
+| An assignment's title, points, link or solutions | the course's assignments: a link shows as soon as it is filled in |
+| A topic's readings, videos and papers | the topic's resources |
+| The room, class time, staff, office hours | the course's details; whatever is empty shows as TBA |
+| The description, grading table, policies and due times | `src/index.njk` in this repo |
 
-The shared templates apply these defaults to future assignments. Do not replace them with one-off direct-document schedule links.
+A topic's slides are linked once they are published, and not before.
 
-## Development and deployment
+**If something is wrong** (a day that isn't a date, a topic that doesn't exist), the site stays as it was and an issue
+named "The site can't update" opens here, saying what to fix. It closes when the site updates again. To update right away, or to
+see what happened, open **Actions > Build Site > Run workflow**.
 
-Run `npm ci` and `npm run build`. Network access is needed to load the published course spreadsheets; check build output for fetch warnings. Generated files are written to `docs/`.
+## How it works
 
-Changes pushed to `main` build and deploy through `.github/workflows/build.yaml`. Verify the deployment succeeds and inspect the live result.
+- `.github/workflows/build.yaml` reads the course every ten minutes, and builds and deploys when what the site shows has
+  changed. A push to `main` builds and deploys too. It needs three secrets, `COURSE_KEY`, `LIBRARY_KEY` and `EDITOR_KEY`:
+  read-only keys made by `tools/site_keys.sh cse-30124` in billding-blocks.
+- GitHub turns the ten-minute check off when a public repo has had no commit for 60 days (a summer), and emails first: turn it back
+  on under **Actions > Build Site**.
+- `lib/course.js` is the one reader of `course.json`; every page's data is a view of it. It, `lib/coursework.js`,
+  `scripts/` and the schedule's templates are the same in the other course sites: change them together.
+- An assignment's page comes from its id: `hw-03` is `homework_03.html`, `lab-02` is `lab_02.html`, `reading-01` is
+  `reading_01.html`, `packet-01` is `practice_packet_01.html`.
+- The homeworks' pictures come from `imgs/` in `wtheisen-courses/nd-cse-30124-assignments` and are served at `/imgs/`.
 
-**Sheet edits publish themselves.** Every 10 minutes the workflow fetches the published sheets and the latest commit to `imgs/` in `wtheisen-courses/nd-cse-30124-assignments`, and fingerprints them; if they differ from what was last deployed, it rebuilds and deploys, otherwise it stops after a few seconds. Expect a sheet edit on the site within about 10-15 minutes. Nothing needs installing and no token is involved. The Apps Script in `apps-script/` still works as an immediate publish (its menu command and quiet-period queue), but the site no longer depends on it.
+## Notebook previews
 
-Sheet downloads go through `lib/fetchCsv.js` (four attempts with timeouts). If a sheet still can't be loaded, or the schedule or Assignments tab comes back empty, the build fails and the live site stays as it was, rather than deploying a site with no schedule. Before deploying, `scripts/verify_build.sh` checks that the core pages and office hours rendered, that every page the home page links to was built, and that each released homework has its notebook link and a reachable preview. It needs no edits per release.
+A homework or lab with a notebook shows a preview when its light and dark pages are committed as
+`static/homeworks/homeworkNN/homeworkNN-{light,dark}.html` or `static/labs/labNN/labNN-{light,dark}.html`.
+
+## Developing
+
+```bash
+npm ci
+npm run serve                     # with live reload
+npm run build                     # into docs/
+bash scripts/verify_build.sh      # what the build checks before it deploys
+```
