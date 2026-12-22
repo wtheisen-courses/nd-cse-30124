@@ -1,0 +1,4149 @@
+{
+ "course": {
+  "id": "cse-30124",
+  "name": "CSE 30124 · Introduction to Artificial Intelligence",
+  "title": "Exploring Artificial Intelligence",
+  "short": "AI2AI",
+  "term": {
+   "id": "sp27",
+   "name": "Spring 2027",
+   "start": "2027-01-11",
+   "end": "2027-05-07"
+  },
+  "meets": {
+   "days": "MW"
+  },
+  "site": "https://30124.williamtheisen.com"
+ },
+ "staff": [],
+ "sections": [
+  {
+   "name": "Unit 01: Machine Learning",
+   "unit": 1,
+   "days": [
+    {
+     "date": "2027-01-11",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Syllabus / GOFAI"
+    },
+    {
+     "date": "2027-01-13",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "hdd",
+     "title": "High Dimensional Data"
+    },
+    {
+     "date": "2027-01-18",
+     "weekday": "Mon",
+     "kind": "off",
+     "title": "MLK Day"
+    },
+    {
+     "date": "2027-01-20",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "knn",
+     "title": "k-Nearest Neighbors",
+     "due": [
+      "reading-01"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "dtree",
+     "title": "Decision Trees"
+    },
+    {
+     "date": "2027-01-27",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "linreg",
+     "title": "Linear Regression",
+     "due": [
+      "reading-02",
+      "hw-01"
+     ]
+    },
+    {
+     "date": "2027-02-01",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "optreg",
+     "title": "Optimization and Regularization"
+    },
+    {
+     "date": "2027-02-03",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "perceptron",
+     "title": "Perceptrons",
+     "due": [
+      "reading-03",
+      "hw-02"
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Anthropic Guest Lecture"
+    },
+    {
+     "date": "2027-02-10",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "logreg",
+     "title": "Logistic Regression and Gradient Descent"
+    },
+    {
+     "date": "2027-02-15",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "svm",
+     "title": "Support Vector Machines",
+     "due": [
+      "reading-04"
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "clustering",
+     "title": "Clustering",
+     "due": [
+      "hw-03"
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "pca",
+     "title": "Principal Component Analysis",
+     "due": [
+      "reading-05"
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "ensemble",
+     "title": "Ensemble Methods",
+     "due": [
+      "hw-04"
+     ]
+    },
+    {
+     "date": "2027-03-01",
+     "weekday": "Mon",
+     "kind": "event",
+     "title": "Review 01"
+    },
+    {
+     "date": "2027-03-03",
+     "weekday": "Wed",
+     "kind": "event",
+     "title": "Review 01"
+    },
+    {
+     "date": "2027-03-08",
+     "weekday": "Mon",
+     "kind": "off",
+     "title": "Spring Break"
+    },
+    {
+     "date": "2027-03-10",
+     "weekday": "Wed",
+     "kind": "off",
+     "title": "Spring Break"
+    },
+    {
+     "date": "2027-03-15",
+     "weekday": "Mon",
+     "kind": "exam",
+     "title": "Exam 01",
+     "due": [
+      "packet-01"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 02: Deep Learning",
+   "unit": 2,
+   "days": [
+    {
+     "date": "2027-03-17",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "eval",
+     "title": "Model Evaluation",
+     "due": [
+      "reading-06",
+      "hw-05"
+     ]
+    },
+    {
+     "date": "2027-03-22",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "ffn",
+     "title": "Feed-Forward Networks",
+     "due": [
+      "reading-07"
+     ]
+    },
+    {
+     "date": "2027-03-24",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "backprop",
+     "title": "Backpropagation",
+     "due": [
+      "hw-06"
+     ]
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Mon",
+     "kind": "off",
+     "title": "Easter Monday"
+    },
+    {
+     "date": "2027-03-31",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "cnn",
+     "title": "Convolutional Neural Networks",
+     "due": [
+      "reading-08"
+     ]
+    },
+    {
+     "date": "2027-04-05",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "rnn",
+     "title": "Recurrent Neural Networks",
+     "due": [
+      "reading-09",
+      "hw-07"
+     ]
+    },
+    {
+     "date": "2027-04-07",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "bptt",
+     "title": "Backpropagation Through Time",
+     "due": [
+      "reading-10"
+     ]
+    },
+    {
+     "date": "2027-04-12",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "attention",
+     "title": "Self-Attention",
+     "due": [
+      "reading-11"
+     ]
+    },
+    {
+     "date": "2027-04-14",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "transformer",
+     "title": "Transformers",
+     "due": [
+      "reading-12"
+     ]
+    },
+    {
+     "date": "2027-04-19",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "rl",
+     "title": "Reinforcement Learning",
+     "due": [
+      "reading-13",
+      "hw-08"
+     ]
+    },
+    {
+     "date": "2027-04-21",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "reasoning",
+     "title": "Reasoning Models",
+     "due": [
+      "reading-14",
+      "hw-09"
+     ]
+    },
+    {
+     "date": "2027-04-26",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "agents",
+     "title": "Agentic LLMs",
+     "due": [
+      "reading-15"
+     ]
+    },
+    {
+     "date": "2027-04-28",
+     "weekday": "Wed",
+     "kind": "lecture",
+     "topic": "review-02-01",
+     "title": "Review 02-01"
+    },
+    {
+     "date": "2027-05-03",
+     "weekday": "Mon",
+     "kind": "lecture",
+     "topic": "review-02-02",
+     "title": "Review 02-02",
+     "due": [
+      "hw-10"
+     ]
+    },
+    {
+     "date": "2027-05-05",
+     "weekday": "Wed",
+     "kind": "exam",
+     "title": "Exam 02",
+     "due": [
+      "packet-02"
+     ]
+    }
+   ]
+  }
+ ],
+ "topics": {
+  "hdd": {
+   "title": "High Dimensional Data",
+   "unit": 1,
+   "pages": {},
+   "resources": []
+  },
+  "knn": {
+   "title": "k-Nearest Neighbors",
+   "unit": 1,
+   "pages": {},
+   "resources": [
+    {
+     "id": "k-nearest-neighbors-clearly-explained",
+     "title": "K-Nearest Neighbors, Clearly Explained!!!!!",
+     "kind": "video",
+     "link": "https://youtu.be/HVXime0nQeI?si=vUOtkw1Q6nxt9Aj3",
+     "topics": [
+      "knn"
+     ],
+     "primary": true
+    },
+    {
+     "id": "knns-hdm",
+     "title": "KNNs (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/machinelearning/knn.html",
+     "topics": [
+      "knn"
+     ]
+    },
+    {
+     "id": "cornell-cs4780",
+     "title": "Cornell CS4780",
+     "kind": "video",
+     "link": "https://youtu.be/oymtGlGdT-k?si=Lg6X6xXHV2BlrJsF",
+     "topics": [
+      "knn"
+     ]
+    },
+    {
+     "id": "mit-6-034-knns",
+     "title": "MIT 6.034 KNNs",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=09mb78oiPkA",
+     "topics": [
+      "knn",
+      "svm"
+     ]
+    },
+    {
+     "id": "k-nearest-neighbor-knn-explained",
+     "title": "K-Nearest Neighbor (KNN) Explained",
+     "kind": "blogpost",
+     "link": "https://www.pinecone.io/learn/k-nearest-neighbor/",
+     "topics": [
+      "knn",
+      "svm"
+     ]
+    }
+   ]
+  },
+  "dtree": {
+   "title": "Decision Trees",
+   "unit": 1,
+   "pages": {},
+   "resources": [
+    {
+     "id": "decision-trees-mlu",
+     "title": "Decision Trees (MLU)",
+     "kind": "blogpost",
+     "link": "https://mlu-explain.github.io/decision-tree/",
+     "topics": [
+      "decision-trees"
+     ],
+     "primary": true
+    },
+    {
+     "id": "fca-sections-7-2-and-7-3-1",
+     "title": "FCA - Sections 7.2 and 7.3.1",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch7.S3.html",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "islp-chapter-8",
+     "title": "ISLP - Chapter 8",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "pml-chapter-18",
+     "title": "PML - Chapter 18",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "uml-chapter-18",
+     "title": "UML - Chapter 18",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-2",
+     "title": "Cornell CS4780",
+     "kind": "video",
+     "link": "https://youtu.be/a3ioGSwfVpE?si=f0JevsrXU2q3LZw6",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "decision-trees-statquest",
+     "title": "Decision Trees (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/7VeUPuFGJHk?si=SO3AHNT9KX1vJdln",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "entropy-statquest",
+     "title": "Entropy (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/YtebGVx-Fxw?si=zC-J1JrOOe64b8cM",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "information-theory-3b1b",
+     "title": "Information Theory (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/v68zYyaEmEA?si=0mkPXsH4BYhxzSCl",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "mit-6-034",
+     "title": "MIT 6.034",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=SXBG3RGr_Rc",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "regression-trees-statquest",
+     "title": "Regression Trees (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/g9c66TUylZ4?si=SpvGvKvq9DmjLXYi",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "decision-trees-r2d3",
+     "title": "Decision Trees (r2d3)",
+     "kind": "blogpost",
+     "link": "https://www.r2d3.us/visual-intro-to-machine-learning-part-1/",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "ig-and-entropy-zhou",
+     "title": "IG and Entropy (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/information-gain/",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "information-theory-olah",
+     "title": "Information Theory (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2015-09-Visual-Information/",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "1966-experiments-in-induction-hunt-et-al",
+     "title": "(1966) Experiments in Induction (Hunt et al.)",
+     "kind": "paper",
+     "link": "https://www.sciencedirect.com/science/article/pii/S0020737369800283",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "1984-classification-and-regression-trees-brieman-et-al",
+     "title": "(1984) Classification and Regression Trees (Brieman et al.)",
+     "kind": "paper",
+     "link": "https://www.taylorfrancis.com/books/mono/10.1201/9781315139470/classification-regression-trees-leo-breiman-jerome-friedman-olshen-charles-stone",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "1986-induction-of-decision-trees-quinlan",
+     "title": "(1986) Induction of Decision Trees (Quinlan)",
+     "kind": "paper",
+     "link": "https://link.springer.com/article/10.1007/BF00116251",
+     "topics": [
+      "decision-trees"
+     ]
+    },
+    {
+     "id": "playing-tennis-decision-tree",
+     "title": "Playing Tennis Decision Tree",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1C8MwpktYioRquWU_tz98funLSbe8nM5x?usp=sharing"
+    }
+   ]
+  },
+  "linreg": {
+   "title": "Linear Regression",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/linreg/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/linreg/linreg-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "l1-regularization-statquest",
+     "title": "L1 Regularization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/NGf0voTMlcs?si=QACQkO-8Msm95saj",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "l2-regularization-statquest",
+     "title": "L2 Regularization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/Q81RR3yKn30?si=tMvAc1m9RHe7WYgH",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "linear-regression-mlu",
+     "title": "Linear Regression (MLU)",
+     "kind": "blogpost",
+     "link": "https://mlu-explain.github.io/linear-regression/",
+     "topics": [
+      "linear-regression"
+     ],
+     "primary": true
+    },
+    {
+     "id": "linear-regression-hdm",
+     "title": "Linear Regression (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/machinelearning/LinReg.html",
+     "topics": [
+      "linear-regression"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-3",
+     "title": "Cornell CS4780",
+     "kind": "reading",
+     "link": "https://youtu.be/_21o_ylL0q4?si=ee6JJ2WxAvA9hfyr",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "d2l-chapter-3-1",
+     "title": "D2L - Chapter 3.1",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_linear-regression/linear-regression.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "fca-sections-7-3-2-first-few-paragraphs-and-7-4-2",
+     "title": "FCA - Sections 7.3.2 (First few paragraphs) and 7.4.2",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch7.S3.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "harvard-cs50",
+     "title": "Harvard CS50",
+     "kind": "reading",
+     "link": "https://youtu.be/-g0iJjnO2_w?si=jNuQG0o83uKw0qbR&t=2371",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "islp-chapter-3",
+     "title": "ISLP - Chapter 3",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "pml-sections-7-5-8-1-3-chapter-11",
+     "title": "PML - Sections 7.5, 8.1.3, Chapter 11",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "stanford-cs221",
+     "title": "Stanford CS221",
+     "kind": "reading",
+     "link": "https://www.youtube.com/watch?v=nEWNNt2KmfQ&list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2&index=5",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "uml-chapter-9-2",
+     "title": "UML - Chapter 9.2",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "bias-and-variance-statquest",
+     "title": "Bias and Variance (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/EuBBz3bI-aA?si=WYsqtbrIZ6ICrYGP",
+     "topics": [
+      "linear-regression"
+     ]
+    },
+    {
+     "id": "linear-regression-statquest",
+     "title": "Linear Regression (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/nk2CQITm_eo?si=LtdQNRlau17NbjjF",
+     "topics": [
+      "linear-regression"
+     ]
+    },
+    {
+     "id": "multiple-regression-statquest",
+     "title": "Multiple Regression (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/zITIFTsivN8?si=f0YbEmnZ6_XFMpY5",
+     "topics": [
+      "linear-regression"
+     ]
+    },
+    {
+     "id": "l1-vs-l2-visualization-statquest",
+     "title": "L1 vs. L2 Visualization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/Xm2C_gTAl8c?si=MovbjzS6Cf-PN70-",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "1805-nouvelles-m-xe9thodes-pour-la-d-xe9termination-des-orbi",
+     "title": "(1805) Nouvelles Méthodes Pour la Détermination des Orbites des Comètes (Legendre)",
+     "kind": "paper",
+     "link": "https://books.google.com/books/about/Nouvelles_m%C3%A9thodes_pour_la_d%C3%A9terminati.html?id=FRcOAAAAQAAJ",
+     "topics": [
+      "linear-regression"
+     ]
+    },
+    {
+     "id": "1809-theoria-motus-corporum-coelestium-in-sectionibus-conici",
+     "title": "(1809) Theoria Motus Corporum Coelestium in Sectionibus Conicis Solem Ambientium (Gauss)",
+     "kind": "paper",
+     "link": "https://archive.org/details/bub_gb_ORUOAAAAQAAJ",
+     "topics": [
+      "linear-regression"
+     ]
+    },
+    {
+     "id": "1970-ridge-regression-biased-estimation-for-nonorthogonal-pr",
+     "title": "(1970) Ridge Regression - Biased Estimation for Nonorthogonal Problems (Hoerl and Kennard)",
+     "kind": "paper",
+     "link": "https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "1996-regression-shrinkage-and-selection-via-the-lasso-tibshi",
+     "title": "(1996) Regression Shrinkage and Selection via the Lasso (Tibshirani)",
+     "kind": "paper",
+     "link": "https://www.jstor.org/stable/2346178?seq=1",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "linear-regression-rasbt",
+     "title": "Linear Regression (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch09/ch09.ipynb",
+     "topics": [
+      "linear-regression"
+     ]
+    },
+    {
+     "id": "singular-value-decomposition",
+     "title": "Singular Value Decomposition",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1aCfC28VxUD-V5lKOZseAkCbWNrqyg1zn?usp=sharing"
+    },
+    {
+     "id": "linear-regression-and-regularization",
+     "title": "Linear Regression and Regularization",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/12I7itMdgphH0ByQPgIIcDlCaYFeCRO0e?usp=sharing"
+    },
+    {
+     "id": "polynomial-regression",
+     "title": "Polynomial Regression",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1-cJATF_fPmO8CyFtjqDM04RRnhCMRfNg?usp=sharing"
+    }
+   ]
+  },
+  "optreg": {
+   "title": "Optimization and Regularization",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/optreg/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/optreg/optreg-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "l1-regularization-statquest",
+     "title": "L1 Regularization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/NGf0voTMlcs?si=QACQkO-8Msm95saj",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "l2-regularization-statquest",
+     "title": "L2 Regularization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/Q81RR3yKn30?si=tMvAc1m9RHe7WYgH",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "gradient-descent-statquest",
+     "title": "Gradient Descent (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/sDv4f4s2SB8?si=TrI_ge8kywlfgmrv",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "cornell-cs4780-3",
+     "title": "Cornell CS4780",
+     "kind": "reading",
+     "link": "https://youtu.be/_21o_ylL0q4?si=ee6JJ2WxAvA9hfyr",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "d2l-chapter-3-1",
+     "title": "D2L - Chapter 3.1",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_linear-regression/linear-regression.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "fca-sections-7-3-2-first-few-paragraphs-and-7-4-2",
+     "title": "FCA - Sections 7.3.2 (First few paragraphs) and 7.4.2",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch7.S3.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "harvard-cs50",
+     "title": "Harvard CS50",
+     "kind": "reading",
+     "link": "https://youtu.be/-g0iJjnO2_w?si=jNuQG0o83uKw0qbR&t=2371",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "islp-chapter-3",
+     "title": "ISLP - Chapter 3",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "pml-sections-7-5-8-1-3-chapter-11",
+     "title": "PML - Sections 7.5, 8.1.3, Chapter 11",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "stanford-cs221",
+     "title": "Stanford CS221",
+     "kind": "reading",
+     "link": "https://www.youtube.com/watch?v=nEWNNt2KmfQ&list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2&index=5",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "uml-chapter-9-2",
+     "title": "UML - Chapter 9.2",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "sgd-statquest",
+     "title": "SGD (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/vMh0zPT0tLI?si=V4gwCG8HGbcQ6kX7",
+     "topics": [
+      "backpropagation",
+      "optimization"
+     ]
+    },
+    {
+     "id": "l1-vs-l2-visualization-statquest",
+     "title": "L1 vs. L2 Visualization (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/Xm2C_gTAl8c?si=MovbjzS6Cf-PN70-",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "gradient-descent-3b1b",
+     "title": "Gradient Descent (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/IHZwWFHWa-w?si=Kn21ycaonExUo5Br",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ]
+    },
+    {
+     "id": "softmax-zhou",
+     "title": "Softmax (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/softmax/",
+     "topics": [
+      "neural-networks",
+      "optimization"
+     ]
+    },
+    {
+     "id": "1970-ridge-regression-biased-estimation-for-nonorthogonal-pr",
+     "title": "(1970) Ridge Regression - Biased Estimation for Nonorthogonal Problems (Hoerl and Kennard)",
+     "kind": "paper",
+     "link": "https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "1996-regression-shrinkage-and-selection-via-the-lasso-tibshi",
+     "title": "(1996) Regression Shrinkage and Selection via the Lasso (Tibshirani)",
+     "kind": "paper",
+     "link": "https://www.jstor.org/stable/2346178?seq=1",
+     "topics": [
+      "linear-regression",
+      "optimization",
+      "regularization"
+     ]
+    },
+    {
+     "id": "visualizing-gradient-descent",
+     "title": "Visualizing Gradient Descent",
+     "kind": "notebook",
+     "link": "https://www.kaggle.com/code/christianwittmann/visualizing-gradient-descent-in-3d",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ]
+    },
+    {
+     "id": "singular-value-decomposition",
+     "title": "Singular Value Decomposition",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1aCfC28VxUD-V5lKOZseAkCbWNrqyg1zn?usp=sharing"
+    },
+    {
+     "id": "linear-regression-and-regularization",
+     "title": "Linear Regression and Regularization",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/12I7itMdgphH0ByQPgIIcDlCaYFeCRO0e?usp=sharing"
+    }
+   ]
+  },
+  "perceptron": {
+   "title": "Perceptrons",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/perceptron/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/perceptron/perceptron-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "perceptrons",
+     "title": "Perceptrons",
+     "kind": "video",
+     "link": "https://youtu.be/l-9ALe3U-Fg?si=tS0U8QDoRylnSHnZ",
+     "topics": [
+      "perceptron"
+     ],
+     "primary": true
+    },
+    {
+     "id": "pml-section-10-2-5",
+     "title": "PML - Section 10.2.5",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "uml-section-9-1-2",
+     "title": "UML - Section 9.1.2",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-4",
+     "title": "Cornell CS4780",
+     "kind": "video",
+     "link": "https://youtu.be/wl7gVvI-HuY?si=25ULeFrFpBytCOTn",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "harvard-cs50-2",
+     "title": "Harvard CS50",
+     "kind": "video",
+     "link": "https://youtu.be/-g0iJjnO2_w?si=rsqf3IhYQV_PKjkc&t=751",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "interview-with-inventor-of-neural-nets-warren-mcculloch",
+     "title": "Interview with Inventor of Neural Nets Warren McCulloch",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=wawMjJUCMVw",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "perceptrons-raschka",
+     "title": "Perceptrons (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/Articles/2015_singlelayer_neurons.html",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "1958-the-perceptron-a-probabilistic-model-for-information-st",
+     "title": "(1958) The Perceptron - A Probabilistic Model for Information Storage and Organization in the Brain (Rosenblatt)",
+     "kind": "paper",
+     "link": "https://www.ling.upenn.edu/courses/cogs501/Rosenblatt1958.pdf",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "1960-adaptive-switching-circuits-widrow-and-hoff",
+     "title": "(1960) Adaptive Switching Circuits (Widrow and Hoff)",
+     "kind": "paper",
+     "link": "https://isl.stanford.edu/~widrow/papers/c1960adaptiveswitching.pdf",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "1969-perceptrons-an-introduction-to-computational-geometry-m",
+     "title": "(1969) Perceptrons - An Introduction to Computational Geometry (Minsky and Papert",
+     "kind": "paper",
+     "link": "https://direct.mit.edu/books/monograph/3132/PerceptronsAn-Introduction-to-Computational",
+     "topics": [
+      "perceptron"
+     ]
+    },
+    {
+     "id": "perceptron",
+     "title": "Perceptron",
+     "kind": "notebook",
+     "link": "https://drive.google.com/file/d/1iX-UsNbA9hPjXkK2xUWrKpGQ-YyQtqcT/view?usp=sharing"
+    }
+   ]
+  },
+  "logreg": {
+   "title": "Logistic Regression and Gradient Descent",
+   "unit": 1,
+   "pages": {},
+   "resources": [
+    {
+     "id": "gradient-descent-statquest",
+     "title": "Gradient Descent (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/sDv4f4s2SB8?si=TrI_ge8kywlfgmrv",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ],
+     "primary": true
+    },
+    {
+     "id": "logistic-regression-mlu",
+     "title": "Logistic Regression (MLU)",
+     "kind": "blogpost",
+     "link": "https://mlu-explain.github.io/logistic-regression/",
+     "topics": [
+      "logistic-regression"
+     ],
+     "primary": true
+    },
+    {
+     "id": "fca-section-7-3-2",
+     "title": "FCA - Section 7.3.2",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch7.S3.html",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "islp-chapter-4-3",
+     "title": "ISLP - Chapter 4.3",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "logistic-regression-hdm",
+     "title": "Logistic Regression (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/machinelearning/LinearClassification.html",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "pml-chapter-10",
+     "title": "PML - Chapter 10",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "uml-section-9-3",
+     "title": "UML - Section 9.3",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-5",
+     "title": "Cornell CS4780",
+     "kind": "video",
+     "link": "https://youtu.be/GnkDzIOxfzI?si=zeTur4eTkD7uHHiv",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "logistic-regression-statquest",
+     "title": "Logistic Regression (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/yIYKR4sgzI8?si=1HhaymUgRNNAMEy3",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "gradient-descent-3b1b",
+     "title": "Gradient Descent (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/IHZwWFHWa-w?si=Kn21ycaonExUo5Br",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ]
+    },
+    {
+     "id": "a-gentle-introduction-to-cross-entropy-for-machine-learning",
+     "title": "A Gentle Introduction to Cross-Entropy for Machine Learning",
+     "kind": "blogpost",
+     "link": "https://machinelearningmastery.com/cross-entropy-for-machine-learning/",
+     "topics": [
+      "logistic-regression",
+      "loss-functions"
+     ]
+    },
+    {
+     "id": "1838-notice-sur-la-loi-que-la-population-poursuit-dans-son-a",
+     "title": "(1838) Notice sur la loi que la population poursuit dans son accroissement (Verhulst)",
+     "kind": "paper",
+     "link": "https://www.neo-classical-physics.info/uploads/3/4/3/6/34363841/verhulst_-_law_of_population.pdf",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "1847-m-xe9thode-g-xe9n-xe9rale-pour-la-r-xe9solution-des-sys",
+     "title": "(1847) Méthode générale pour la résolution des systèmes d’équations simultanées (Cauchy)",
+     "kind": "paper",
+     "link": "https://cs.uwaterloo.ca/~y328yu/classics/cauchy-en.pdf",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "1958-the-regression-analysis-of-binary-sequences-cox",
+     "title": "(1958) The Regression Analysis of Binary Sequences (Cox)",
+     "kind": "paper",
+     "link": "https://www.jstor.org/stable/2983890?seq=1",
+     "topics": [
+      "logistic-regression"
+     ]
+    },
+    {
+     "id": "visualizing-gradient-descent",
+     "title": "Visualizing Gradient Descent",
+     "kind": "notebook",
+     "link": "https://www.kaggle.com/code/christianwittmann/visualizing-gradient-descent-in-3d",
+     "topics": [
+      "logistic-regression",
+      "optimization"
+     ]
+    },
+    {
+     "id": "numpy-lr-and-gd",
+     "title": "Numpy LR and GD",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1Td14eL3FLIjn5WxUlmdIT1A2nyYZ-Oms?usp=sharing"
+    },
+    {
+     "id": "logistic-regression-visualization",
+     "title": "Logistic Regression Visualization",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1EEsiC4noy6ncQdm9wxLnPwO82R9zncWQ?usp=sharing"
+    }
+   ]
+  },
+  "svm": {
+   "title": "Support Vector Machines",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/svm/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/svm/svm-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "knn-statquest",
+     "title": "KNN (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/HVXime0nQeI?si=vUOtkw1Q6nxt9Aj3",
+     "topics": [
+      "svm"
+     ],
+     "primary": true
+    },
+    {
+     "id": "svms-statquest",
+     "title": "SVMs (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/efR1C6CvhmE?si=i5q-s8QuxKEAQ3Az",
+     "topics": [
+      "svm"
+     ],
+     "primary": true
+    },
+    {
+     "id": "an-idiot-s-guide-to-support-vector-machines",
+     "title": "An Idiot's Guide to Support Vector Machines",
+     "kind": "reading",
+     "link": "https://web.mit.edu/6.034/wwwbob/svm.pdf",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "islp-sections-3-5-4-7-6-and-chapter-9",
+     "title": "ISLP - Sections 3.5, 4.7.6 and Chapter 9",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "knn-hdm",
+     "title": "KNN (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/machinelearning/knn.html",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "pml-sections-16-1-17-3",
+     "title": "PML - Sections 16.1, 17.3",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "svms-hdm",
+     "title": "SVMs (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/machinelearning/svm.html",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "uml-chapters-15-19",
+     "title": "UML - Chapters 15, 19",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "mit-6-034-knns",
+     "title": "MIT 6.034 KNNs",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=09mb78oiPkA",
+     "topics": [
+      "knn",
+      "svm"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-knns",
+     "title": "Cornell CS4780 KNNs",
+     "kind": "video",
+     "link": "https://youtu.be/oymtGlGdT-k?si=Lg6X6xXHV2BlrJsF",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-svms-1",
+     "title": "Cornell CS4780 SVMs 1",
+     "kind": "video",
+     "link": "https://youtu.be/xpHQ6UhMlx4?si=o64fVVn6-FDP3Ar3",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-svms-2",
+     "title": "Cornell CS4780 SVMs 2",
+     "kind": "video",
+     "link": "https://youtu.be/RwF1esLCG4U?si=780GX0R-c0qWDogU",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "harvard-cs50-0-00-12-30-and-33-29-39-41",
+     "title": "Harvard CS50 (0:00 - 12:30 and 33:29 - 39:41)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "mit-6-034-svms",
+     "title": "MIT 6.034 SVMs",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=_PwhiWxHK8o",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "support-vector-machines-in-python-from-start-to-finish-statq",
+     "title": "Support Vector Machines in Python from Start to Finish (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/8A7L0GsBiLQ?si=vLhjWreNHu1h_Kxy",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "k-nearest-neighbor-knn-explained",
+     "title": "K-Nearest Neighbor (KNN) Explained",
+     "kind": "blogpost",
+     "link": "https://www.pinecone.io/learn/k-nearest-neighbor/",
+     "topics": [
+      "knn",
+      "svm"
+     ]
+    },
+    {
+     "id": "kernel-methods-raschka",
+     "title": "Kernel Methods (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/Articles/2014_kernel_pca.html",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "machine-learning-algorithms-explained-support-vector-machine",
+     "title": "Machine Learning Algorithms Explained: Support Vector Machine",
+     "kind": "blogpost",
+     "link": "https://www.stratascratch.com/blog/machine-learning-algorithms-explained-support-vector-machine/",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "1963-a-note-on-one-class-of-perceptrons-vapnik-and-chervonen",
+     "title": "(1963) A Note on One Class of Perceptrons (Vapnik and Chervonenkis)",
+     "kind": "paper",
+     "link": "https://www.semanticscholar.org/paper/A-note-one-class-of-perceptrons-Vapnik/4c2d9e61b7f406f2ca35e63cbbb23e7cf7a85c2a",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "1992-a-training-algorithm-for-optimal-margin-classifiers-bos",
+     "title": "(1992) A Training Algorithm for Optimal Margin Classifiers (Boser et al.)",
+     "kind": "paper",
+     "link": "https://dl.acm.org/doi/10.1145/130385.130401",
+     "topics": [
+      "svm"
+     ]
+    },
+    {
+     "id": "1995-support-vector-networks-cortes-and-vapnik",
+     "title": "(1995) Support-Vector Networks (Cortes and Vapnik)",
+     "kind": "paper",
+     "link": "https://link.springer.com/article/10.1007/BF00994018",
+     "topics": [
+      "svm"
+     ]
+    }
+   ]
+  },
+  "clustering": {
+   "title": "Clustering",
+   "unit": 1,
+   "pages": {},
+   "resources": [
+    {
+     "id": "clustering-how-it-works-in-plain-english",
+     "title": "Clustering: How It Works (In Plain English!)",
+     "kind": "blogpost",
+     "link": "https://web.archive.org/web/20250115001509/https://blog.dataiku.com/clustering-how-it-works-in-plain-english#expand",
+     "topics": [
+      "clustering"
+     ],
+     "primary": true
+    },
+    {
+     "id": "fca-section-10-3",
+     "title": "FCA - Section 10.3",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch10.S3.html",
+     "topics": [
+      "clustering"
+     ]
+    },
+    {
+     "id": "islp-section-12-4",
+     "title": "ISLP - Section 12.4",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "clustering"
+     ]
+    },
+    {
+     "id": "pml-chapter-21",
+     "title": "PML - Chapter 21",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "clustering"
+     ]
+    },
+    {
+     "id": "uml-chapter-22",
+     "title": "UML - Chapter 22",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "clustering"
+     ]
+    },
+    {
+     "id": "clustering-with-dbscan-clearly-explained-statquest",
+     "title": "Clustering with DBSCAN, Clearly Explained!!! (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/RDZUdRSDOok?si=6mxUsmeOYUgTpCPC",
+     "topics": [
+      "clustering"
+     ]
+    },
+    {
+     "id": "hierarchical-statquest",
+     "title": "Hierarchical (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/7xHsRkOdVwo?si=f8UkfIYcaxpyEUVk",
+     "topics": [
+      "clustering"
+     ]
+    },
+    {
+     "id": "k-means-statquest",
+     "title": "K-Means (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/4b5d3muPQmA?si=T2ow71QcEXdbKt7V",
+     "topics": [
+      "clustering"
+     ]
+    },
+    {
+     "id": "clustering-rasbt",
+     "title": "Clustering (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch10/ch10.ipynb",
+     "topics": [
+      "clustering"
+     ]
+    },
+    {
+     "id": "clustering-visualizations",
+     "title": "Clustering Visualizations",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1WWysdY8e08f9tEC_P_lxt0INBAzmx8yn?usp=sharing"
+    },
+    {
+     "id": "gmm-clustering",
+     "title": "GMM Clustering",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1tYH-ZkSDrRlJlPKxKsY89SSR01teZ0dr?usp=sharing"
+    }
+   ]
+  },
+  "pca": {
+   "title": "Principal Component Analysis",
+   "unit": 1,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/pca/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/pca/pca-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "pca-statquest",
+     "title": "PCA (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/FgakZw6K1QQ?si=rvTJ67NAVVYZhoOh",
+     "topics": [
+      "pca"
+     ],
+     "primary": true
+    },
+    {
+     "id": "islp-section-12-2",
+     "title": "ISLP - Section 12.2",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "pml-section-20-1",
+     "title": "PML - Section 20.1",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "uml-chapter-23-1",
+     "title": "UML - Chapter 23.1",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "covariance-statquest",
+     "title": "Covariance (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/qtaqvPAeEJY?si=bw-zWo3JmyX0PvGg",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "pca-short-statquest",
+     "title": "PCA (Short) (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/HMOI_lkzW08?si=MkLlaC0hgAeh9009",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "t-sne-statquest",
+     "title": "t-SNE (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/NEaUSP4YerM?si=lME2kIla7hilnX4w",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "lda-raschka",
+     "title": "LDA (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/Articles/2014_python_lda.html",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "mnist-olah",
+     "title": "MNIST (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2014-10-Visualizing-MNIST/",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "pca-from-scratch-raschka",
+     "title": "PCA from scratch (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/Articles/2014_pca_step_by_step.html",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "pca-raschka",
+     "title": "PCA (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/Articles/2015_pca_in_3_steps.html",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "standardization-raschka",
+     "title": "Standardization (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/Articles/2014_about_feature_scaling.html",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "pca-rasbt",
+     "title": "PCA (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch05/ch05.ipynb",
+     "topics": [
+      "pca"
+     ]
+    },
+    {
+     "id": "pca-visualization",
+     "title": "PCA Visualization",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1v1DV3oqt-XiMxsqTGyek6stAJ_S8LjeJ?usp=sharing"
+    }
+   ]
+  },
+  "ensemble": {
+   "title": "Ensemble Methods",
+   "unit": 1,
+   "pages": {},
+   "resources": [
+    {
+     "id": "a-gentle-introduction-to-ensemble-learning-methods",
+     "title": "A Gentle Introduction to Ensemble Learning Methods",
+     "kind": "reading",
+     "link": "https://machinelearningmastery.com/tour-of-ensemble-learning-algorithms/",
+     "topics": [
+      "ensembles"
+     ],
+     "primary": true
+    },
+    {
+     "id": "bagging-classifier",
+     "title": "Bagging Classifier",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/machine-learning/what-is-bagging-classifier/",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "boosting-in-machine-learning",
+     "title": "Boosting in Machine Learning",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/machine-learning/boosting-in-machine-learning/",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "ensemble-learning-geeksforgeeks",
+     "title": "Ensemble Learning (geeksforgeeks)",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/machine-learning/a-comprehensive-guide-to-ensemble-learning/",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "ensemble-methods-in-machine-learning",
+     "title": "Ensemble Methods in Machine Learning",
+     "kind": "reading",
+     "link": "https://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "ensembles-sklearn",
+     "title": "Ensembles (sklearn)",
+     "kind": "reading",
+     "link": "https://scikit-learn.org/stable/modules/ensemble.html",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "random-forests-algorithms-geeksforgeeks",
+     "title": "Random Forests Algorithms (geeksforgeeks)",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/machine-learning/random-forest-algorithm-in-machine-learning/",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "stacking-in-machine-learning",
+     "title": "Stacking in Machine Learning",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/machine-learning/stacking-in-machine-learning/",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "types-of-ensemble-learning-geeksforgeeks",
+     "title": "Types of Ensemble Learning (geeksforgeeks)",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/machine-learning/types-of-ensemble-learning/",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "voting-in-machine-learning",
+     "title": "Voting in Machine Learning",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/machine-learning/voting-in-machine-learning/",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "what-is-ensemble-learning-ibm",
+     "title": "What is Ensemble Learning (IBM)",
+     "kind": "reading",
+     "link": "https://www.ibm.com/think/topics/ensemble-learning",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "what-is-random-forest-ibm",
+     "title": "What is Random Forest (IBM)",
+     "kind": "reading",
+     "link": "https://www.ibm.com/think/topics/random-forest",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "bootstrapping-main-ideas-statquest",
+     "title": "Bootstrapping Main Ideas!!! (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/Xz0x-8-cgaQ?si=ydUempGO5-JwaFnt",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "gradient-boost-classification-statquest",
+     "title": "Gradient Boost: Classification (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/jxuNLH5dXCs?si=FpRQIZe5c4otpb4v",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "gradient-boost-regression-main-ideas-statquest",
+     "title": "Gradient Boost: Regression Main Ideas (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/3CC4N4z3GJc?si=_iq_95jenMdF44D7",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "random-forests-building-using-and-evaluating-statquest",
+     "title": "Random Forests: Building, Using, and Evaluating (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/J4Wdy0Wc_xQ?si=vlAjTIfhCOvEad8C",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "xgboost-classification-statquest",
+     "title": "XGBoost: Classification (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/8b1JEDvenQU?si=XcYu0pX-FtwhkAon",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "xgboost-in-python-from-start-to-finish-statquest",
+     "title": "XGBoost in Python from Start to Finish (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/GrJP9FLV3FE?si=QUsTYpBanApBha3b",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "xgboost-regression-statquest",
+     "title": "XGBoost: Regression (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/OtD8wVaFm6E?si=4pGpQI27kYwhupU2",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "ensemble-classifier-raschka",
+     "title": "Ensemble Classifier (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/Articles/2014_ensemble_classifier.html",
+     "topics": [
+      "ensembles"
+     ]
+    },
+    {
+     "id": "ensemble-learning-rasbt",
+     "title": "Ensemble Learning (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch07/ch07.ipynb",
+     "topics": [
+      "ensembles"
+     ]
+    }
+   ]
+  },
+  "eval": {
+   "title": "Model Evaluation",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/eval/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/eval/eval-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "confusion-matrix-statquest",
+     "title": "Confusion Matrix (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/Kdsp6soqA7o?si=g3ssfI10Oqdms09K",
+     "topics": [
+      "model-evaluation"
+     ],
+     "primary": true
+    },
+    {
+     "id": "precision-vs-recall",
+     "title": "Precision vs. Recall",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=qWfzIYCvBqo",
+     "topics": [
+      "model-evaluation"
+     ],
+     "primary": true
+    },
+    {
+     "id": "roc-auc-statquest",
+     "title": "ROC/AUC (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/4jRBRDbJemM?si=5sp5qUoMbHvygXYP",
+     "topics": [
+      "model-evaluation"
+     ],
+     "primary": true
+    },
+    {
+     "id": "model-evaluation-raschka-2",
+     "title": "Model Evaluation (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2016/model-evaluation-selection-part3.html",
+     "topics": [
+      "model-evaluation"
+     ]
+    },
+    {
+     "id": "model-evaluation-raschka",
+     "title": "Model Evaluation (Raschka)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/1811.12808",
+     "topics": [
+      "model-evaluation"
+     ]
+    },
+    {
+     "id": "model-evaluation-rasbt",
+     "title": "Model Evaluation (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch06/ch06.ipynb",
+     "topics": [
+      "model-evaluation"
+     ]
+    }
+   ]
+  },
+  "ffn": {
+   "title": "Feed-Forward Networks",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/ffn/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/ffn/ffn-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "but-what-is-a-neural-network-deep-learning-chapter-1",
+     "title": "But what is a neural network? | Deep learning chapter 1",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "topics": [
+      "neural-networks"
+     ],
+     "primary": true
+    },
+    {
+     "id": "d2l-sections-5-1-and-5-2",
+     "title": "D2L - Sections 5.1 and 5.2",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_multilayer-perceptrons/index.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "fca-section-8-1-until-8-1-1",
+     "title": "FCA - Section 8.1 (Until 8.1.1)",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "islp-sections-10-1-10-2",
+     "title": "ISLP - Sections 10.1, 10.2",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "neural-networks-hdm",
+     "title": "Neural Networks (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/neuralnetworks/01NeuralNets.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "pml-section-13-2",
+     "title": "PML - Section 13.2",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "uml-sections-20-1-20-5",
+     "title": "UML - Sections 20.1 - 20.5",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "mit-6-034-2",
+     "title": "MIT 6.034",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=uXt8qF2Zzfo",
+     "topics": [
+      "backpropagation",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "matrix-math-statquest",
+     "title": "Matrix Math (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/ZTt9gsGcdDo?si=WPN9Vxtbm_94C-nq",
+     "topics": [
+      "linear-algebra",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "pytorch-statquest",
+     "title": "pytorch (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/FHdlXe1bSe4?si=jrQBr_XpoS7moqoO",
+     "topics": [
+      "linear-algebra",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "but-what-is-a-neural-network-3b1b",
+     "title": "But what is a neural network? (3b1b)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "harvard-cs50-0-00-16-00",
+     "title": "Harvard CS50 (0:00 - 16:00)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "neural-networks-statquest",
+     "title": "Neural Networks (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/CqOfi41LfDw?si=uc3frgwCzGIqxuQN",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "stanford-cs221-2",
+     "title": "Stanford CS221",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=pnKXgBHuN58&list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2&index=11",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "one-hot-zhou",
+     "title": "One-hot (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/one-hot/",
+     "topics": [
+      "high-dimensional-data",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "loss-functions-raschka",
+     "title": "Loss Functions (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2022/losses-learned-part1.html",
+     "topics": [
+      "loss-functions",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "neural-networks-zhou",
+     "title": "Neural Networks (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/intro-to-neural-networks/",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "softmax-zhou",
+     "title": "Softmax (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/softmax/",
+     "topics": [
+      "neural-networks",
+      "optimization"
+     ]
+    },
+    {
+     "id": "mlp-from-scratch-rasbt",
+     "title": "MLP from scratch (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch11/ch11.ipynb",
+     "topics": [
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "simple-ffn-visualization",
+     "title": "Simple FFN Visualization",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/14S8IbQQ59TNdJAF0jqGVKjh4kpu3tT_L?usp=sharing"
+    },
+    {
+     "id": "tom-notebook",
+     "title": "Tom Notebook",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1Xhw79tDJwihwBXQV01DVTPFs9GS_367R"
+    }
+   ]
+  },
+  "backprop": {
+   "title": "Backpropagation",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/backprop/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/backprop/backprop-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "backpropagation-intuitively-deep-learning-chapter-3",
+     "title": "Backpropagation, intuitively | Deep Learning Chapter 3",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=Ilg3gGewQ5U",
+     "topics": [
+      "backpropagation"
+     ],
+     "primary": true
+    },
+    {
+     "id": "gradient-descent-how-neural-networks-learn-deep-learning-cha",
+     "title": "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "topics": [
+      "backpropagation"
+     ],
+     "primary": true
+    },
+    {
+     "id": "d2l-section-5-3",
+     "title": "D2L - Section 5.3",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "fca-sections-8-1-1-and-8-2",
+     "title": "FCA - Sections 8.1.1 and 8.2",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S1.html",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "islp-section-10-7",
+     "title": "ISLP - Section 10.7",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "pml-section-13-3",
+     "title": "PML - Section 13.3",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "uml-section-20-6",
+     "title": "UML - Section 20.6",
+     "kind": "reading",
+     "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "backprop-statquest",
+     "title": "Backprop (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/IN2XmBhILt4?si=9tYxD7DT3xvBuYGz",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "backpropagation-calculus-deep-learning-chapter-4",
+     "title": "Backpropagation calculus | Deep Learning Chapter 4",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=tIeHLnjs5U8",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "building-micograd-karpathy",
+     "title": "Building Micograd (Karpathy)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=VMj-3S1tku0",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "chain-rule-statquest",
+     "title": "Chain Rule (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/wl1myxrtQHQ?si=npy0cR-pfY5RIT5t",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "harvard-cs50-16-00-39-00",
+     "title": "Harvard CS50 (16:00 - 39:00)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "stanford-cs221-backprop",
+     "title": "Stanford CS221 - Backprop",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=OcAF-l2xB9Y&list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2&index=12",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "stanford-cs221-sgd",
+     "title": "Stanford CS221 - SGD",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=bl2WgBLH0tI&list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2&index=7",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "mit-6-034-2",
+     "title": "MIT 6.034",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=uXt8qF2Zzfo",
+     "topics": [
+      "backpropagation",
+      "neural-networks"
+     ]
+    },
+    {
+     "id": "sgd-statquest",
+     "title": "SGD (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/vMh0zPT0tLI?si=V4gwCG8HGbcQ6kX7",
+     "topics": [
+      "backpropagation",
+      "optimization"
+     ]
+    },
+    {
+     "id": "backprop-karpathy",
+     "title": "Backprop (Karpathy)",
+     "kind": "blogpost",
+     "link": "https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "backprop-olah",
+     "title": "Backprop (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2015-08-Backprop/",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "pytorch-computation-graphs-rasbt",
+     "title": "Pytorch Computation Graphs (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch13/ch13_part1.ipynb",
+     "topics": [
+      "backpropagation"
+     ]
+    },
+    {
+     "id": "numpy-backprop",
+     "title": "Numpy Backprop",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1ogAx_Bqe80PsFzloNR7W0Ijd1YePNGVU?usp=sharing"
+    },
+    {
+     "id": "ml-to-dl-lecture2-5-video-tom",
+     "title": "ML to DL Lecture2.5 Video (Tom)",
+     "kind": "video",
+     "link": "https://drive.google.com/file/d/1vSnLhVt_F5HaWYV8saMTEBv7qjTg3Tb9/view?usp=drive_link"
+    }
+   ]
+  },
+  "cnn": {
+   "title": "Convolutional Neural Networks",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/cnn/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/cnn/cnn-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "cnns-statquest",
+     "title": "CNNs (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/HGwBXDKFk9I?si=5k2GTtevGNxIMEXQ",
+     "topics": [
+      "cnn"
+     ],
+     "primary": true
+    },
+    {
+     "id": "cnn-animations-hdm",
+     "title": "CNN Animations (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/neuralnetworks/convolutionDemos.html",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "cnns-hdm",
+     "title": "CNNs (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/neuralnetworks/03ConvolutionNeuralNetworks.html",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "d2l-chapters-7-and-8",
+     "title": "D2L - Chapters 7 and 8",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_convolutional-neural-networks/index.html",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "fca-section-8-4",
+     "title": "FCA - Section 8.4",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S4.html",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "islp-section-10-3",
+     "title": "ISLP - Section 10.3",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "pml-chapter-14",
+     "title": "PML - Chapter 14",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "convolution-2-3b1b",
+     "title": "Convolution 2 (3b1b)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=8rrHTtUzyZA",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "convolution-3b1b",
+     "title": "Convolution (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/KuXjwB4LzSA?si=ulXCDjK3Qd2WZOc0",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "harvard-cs50-53-00-1-27-12",
+     "title": "Harvard CS50 (53:00 - 1:27:12)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "cnns-olah",
+     "title": "CNNs (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2014-07-Conv-Nets-Modular/",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "cnns-rao",
+     "title": "CNNs (Rao)",
+     "kind": "blogpost",
+     "link": "https://medium.com/data-science/deep-learning-illustrated-part-3-convolutional-neural-networks-96b900b0b9e0",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "cnns-zhou",
+     "title": "CNNs (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/intro-to-cnns-part-1/",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "convolutions-olah",
+     "title": "Convolutions (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2014-07-Understanding-Convolutions/",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "cnn-rasbt",
+     "title": "CNN (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch14/ch14_part1.ipynb",
+     "topics": [
+      "cnn"
+     ]
+    },
+    {
+     "id": "mnist-cnn",
+     "title": "MNIST CNN",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1yYw7SwTl5Q5F_gFLfjEWwW328v3SbPB0?usp=sharing"
+    },
+    {
+     "id": "cifar-cnn",
+     "title": "CIFAR CNN",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1NNPzM7Nsx-4zBIUIhK2b-PO74Wcv1QGG?usp=sharing"
+    }
+   ]
+  },
+  "rnn": {
+   "title": "Recurrent Neural Networks",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/rnn/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/rnn/rnn-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "rnns-statquest",
+     "title": "RNNs (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/AsNTP8Kwu80?si=Dm7SlTxtLYedMi7R",
+     "topics": [
+      "rnn"
+     ],
+     "primary": true
+    },
+    {
+     "id": "d2l-chapters-9-and-10",
+     "title": "D2L - Chapters 9 and 10",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_recurrent-neural-networks/index.html",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-until-8-5-4",
+     "title": "FCA - Section 8.5 until 8.5.4",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "islp-section-10-5",
+     "title": "ISLP - Section 10.5",
+     "kind": "reading",
+     "link": "https://www.statlearning.com/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "pml-section-15-2",
+     "title": "PML - Section 15.2",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-cheatsheet-stanford",
+     "title": "RNN Cheatsheet (Stanford)",
+     "kind": "reading",
+     "link": "https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-hdm",
+     "title": "RNN (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/neuralnetworks/02RecurrentNeuralNetworks.html",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "lstms-statquest",
+     "title": "LSTMs (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/YCzL96nL7j0?si=cy5A4boGNLkMu6os",
+     "topics": [
+      "bptt",
+      "rnn"
+     ]
+    },
+    {
+     "id": "harvard-cs50-1-27-00-end",
+     "title": "Harvard CS50 (1:27:00 - end)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "lstms-olah",
+     "title": "LSTMs (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/",
+     "topics": [
+      "bptt",
+      "rnn"
+     ]
+    },
+    {
+     "id": "bow-zhou",
+     "title": "BoW (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/bag-of-words/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-stock-prices-lilian",
+     "title": "RNN Stock Prices (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2017-07-08-stock-rnn-part-1/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnns-karpathy",
+     "title": "RNNs (Karpathy)",
+     "kind": "blogpost",
+     "link": "https://karpathy.github.io/2015/05/21/rnn-effectiveness/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnns-zhou",
+     "title": "RNNs (Zhou)",
+     "kind": "blogpost",
+     "link": "https://victorzhou.com/blog/intro-to-rnns/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "word-embeddings-lilian",
+     "title": "Word Embeddings (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2017-10-15-word-embedding/",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "word-embeddings-olah",
+     "title": "Word Embeddings (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2014-07-NLP-RNNs-Representations/",
+     "topics": [
+      "rnn",
+      "word-embeddings"
+     ]
+    },
+    {
+     "id": "neural-machine-translation-by-jointly-learning-to-align-and-",
+     "title": "Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/1409.0473",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-part-1-rasbt",
+     "title": "RNN Part 1 (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch15/ch15_part1.ipynb",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "rnn-part-2-rasbt",
+     "title": "RNN Part 2 (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch15/ch15_part2.ipynb",
+     "topics": [
+      "rnn"
+     ]
+    },
+    {
+     "id": "character-level-lstm",
+     "title": "Character-Level LSTM",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1soMewNR1oVJvznbfa6oI1PUnKeblZdRc?usp=sharing"
+    }
+   ]
+  },
+  "bptt": {
+   "title": "Backpropagation Through Time",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/bptt/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/bptt/bptt-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "l15-4-backpropagation-through-time-overview-raschka",
+     "title": "L15.4 Backpropagation Through Time Overview (Raschka)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=0XdPIqi0qpg",
+     "topics": [
+      "bptt"
+     ],
+     "primary": true
+    },
+    {
+     "id": "backpropagation-through-time",
+     "title": "Backpropagation Through Time",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_recurrent-neural-networks/bptt.html",
+     "topics": [
+      "bptt"
+     ]
+    },
+    {
+     "id": "backpropagation-through-time-2",
+     "title": "Backpropagation Through Time",
+     "kind": "reading",
+     "link": "https://bnaskrecki.faculty.wmi.amu.edu.pl/nnets/_build/html/part10_rnn/ch33_bptt.html",
+     "topics": [
+      "bptt"
+     ]
+    },
+    {
+     "id": "lstms-statquest",
+     "title": "LSTMs (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/YCzL96nL7j0?si=cy5A4boGNLkMu6os",
+     "topics": [
+      "bptt",
+      "rnn"
+     ]
+    },
+    {
+     "id": "backpropagation-through-time-and-vanishing-gradients",
+     "title": "Backpropagation Through Time and Vanishing Gradients",
+     "kind": "blogpost",
+     "link": "https://dennybritz.com/posts/wildml/recurrent-neural-networks-tutorial-part-3/",
+     "topics": [
+      "bptt"
+     ]
+    },
+    {
+     "id": "backpropagation-through-time-how-rnns-learn",
+     "title": "Backpropagation Through Time – How RNNs Learn",
+     "kind": "blogpost",
+     "link": "https://towardsdatascience.com/backpropagation-through-time-how-rnns-learn-e5bc03ad1f0a/",
+     "topics": [
+      "bptt"
+     ]
+    },
+    {
+     "id": "yes-you-should-understand-backprop",
+     "title": "Yes you should understand backprop",
+     "kind": "blogpost",
+     "link": "https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b",
+     "topics": [
+      "bptt"
+     ]
+    },
+    {
+     "id": "lstms-olah",
+     "title": "LSTMs (Olah)",
+     "kind": "blogpost",
+     "link": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/",
+     "topics": [
+      "bptt",
+      "rnn"
+     ]
+    }
+   ]
+  },
+  "attention": {
+   "title": "Self-Attention",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/attention/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/attention/attention-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "attention-in-transformers-step-by-step",
+     "title": "Attention in transformers, step-by-step",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "transformers-the-tech-behind-llms",
+     "title": "Transformers, the tech behind LLMs",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "multi-head-attention-mechanism",
+     "title": "Multi-Head Attention Mechanism",
+     "kind": "reading",
+     "link": "https://www.geeksforgeeks.org/nlp/multi-head-attention-mechanism/",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "attention-hdm",
+     "title": "Attention (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/transformer/attention.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "d2l-sections-11-1-through-11-6",
+     "title": "D2L - Sections 11.1 through 11.6",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-4",
+     "title": "FCA - Section 8.5.4",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "pml-section-15-4",
+     "title": "PML - Section 15.4",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-statquest",
+     "title": "Attention (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/PSs6nxngL6k?si=gfuV6LQqtS0jDxQc",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "harvard-cs50-35-40-54-15",
+     "title": "Harvard CS50 (35:40 - 54:15)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "matrix-math-statquest-2",
+     "title": "Matrix Math (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/KphmOJnLAdI?si=dkXEgyn5ImhMdDnD",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-neural-networks-chatgpt-s-foundation-clearly-exp",
+     "title": "Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!! (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/zxQyTK8quyY?si=RmuILpPXyn2Ne-kY",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "a-visual-guide-to-attention-variants-in-modern-llms",
+     "title": "A Visual Guide to Attention Variants in Modern LLMs",
+     "kind": "blogpost",
+     "link": "https://magazine.sebastianraschka.com/p/visual-attention-variants",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "transformers-explained-visually-part-3-multi-head-attention-",
+     "title": "Transformers Explained Visually (Part 3): Multi-head Attention, deep dive",
+     "kind": "blogpost",
+     "link": "https://towardsdatascience.com/transformers-explained-visually-part-3-multi-head-attention-deep-dive-1c1ff1024853/",
+     "topics": [
+      "attention"
+     ]
+    },
+    {
+     "id": "annotated-transformer-harvard",
+     "title": "Annotated Transformer (Harvard)",
+     "kind": "blogpost",
+     "link": "http://nlp.seas.harvard.edu/annotated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-lilian",
+     "title": "Attention (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "illustrated-transformer-alammar",
+     "title": "Illustrated Transformer (Alammar)",
+     "kind": "blogpost",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "programming-self-attention-raschka",
+     "title": "Programming Self-Attention (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformers-lilian",
+     "title": "Transformers (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-is-all-you-need-vaswani-et-al",
+     "title": "Attention is All You Need (Vaswani et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/abs/1706.03762",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "bert-pre-training-of-deep-bidirectional-transformers-for-lan",
+     "title": "BERT Pre-training of Deep Bidirectional Transformers for Language Understanding (Devlin et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/1810.04805",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "improving-language-understanding-by-generative-pre-training-",
+     "title": "Improving Language Understanding by Generative Pre-Training (Radford et al.)",
+     "kind": "paper",
+     "link": "https://gwern.net/doc/www/s3-us-west-2.amazonaws.com/d73fdc5ffa8627bce44dcda2fc012da638ffb158.pdf",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-family-tree-amatriain-et-al",
+     "title": "Transformer Family Tree (Amatriain et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/2302.07730",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-rasbt",
+     "title": "Attention (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch16/ch16-part1-self-attention.ipynb",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    }
+   ]
+  },
+  "transformer": {
+   "title": "Transformers",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/transformer/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/transformer/transformer-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "weights-vol-1-pgs-11-16",
+     "title": "Weights, Vol 1. (pgs. 11 - 16)",
+     "kind": "reading",
+     "link": "https://weights-press.netlify.app/pdfs/WEIGHTS-Volume-1-Digital.pdf",
+     "topics": [
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "attention-in-transformers-step-by-step",
+     "title": "Attention in transformers, step-by-step",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "transformers-the-tech-behind-llms",
+     "title": "Transformers, the tech behind LLMs",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "topics": [
+      "attention",
+      "transformer"
+     ],
+     "primary": true
+    },
+    {
+     "id": "attention-hdm",
+     "title": "Attention (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/transformer/attention.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "d2l-sections-11-1-through-11-6",
+     "title": "D2L - Sections 11.1 through 11.6",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-4",
+     "title": "FCA - Section 8.5.4",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "pml-section-15-4",
+     "title": "PML - Section 15.4",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-statquest",
+     "title": "Attention (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/PSs6nxngL6k?si=gfuV6LQqtS0jDxQc",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "harvard-cs50-35-40-54-15",
+     "title": "Harvard CS50 (35:40 - 54:15)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "matrix-math-statquest-2",
+     "title": "Matrix Math (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/KphmOJnLAdI?si=dkXEgyn5ImhMdDnD",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-neural-networks-chatgpt-s-foundation-clearly-exp",
+     "title": "Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!! (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/zxQyTK8quyY?si=RmuILpPXyn2Ne-kY",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "annotated-transformer-harvard",
+     "title": "Annotated Transformer (Harvard)",
+     "kind": "blogpost",
+     "link": "http://nlp.seas.harvard.edu/annotated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-lilian",
+     "title": "Attention (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "illustrated-transformer-alammar",
+     "title": "Illustrated Transformer (Alammar)",
+     "kind": "blogpost",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "programming-self-attention-raschka",
+     "title": "Programming Self-Attention (Raschka)",
+     "kind": "blogpost",
+     "link": "https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformers-lilian",
+     "title": "Transformers (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-is-all-you-need-vaswani-et-al",
+     "title": "Attention is All You Need (Vaswani et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/abs/1706.03762",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "bert-pre-training-of-deep-bidirectional-transformers-for-lan",
+     "title": "BERT Pre-training of Deep Bidirectional Transformers for Language Understanding (Devlin et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/1810.04805",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "improving-language-understanding-by-generative-pre-training-",
+     "title": "Improving Language Understanding by Generative Pre-Training (Radford et al.)",
+     "kind": "paper",
+     "link": "https://gwern.net/doc/www/s3-us-west-2.amazonaws.com/d73fdc5ffa8627bce44dcda2fc012da638ffb158.pdf",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "transformer-family-tree-amatriain-et-al",
+     "title": "Transformer Family Tree (Amatriain et al.)",
+     "kind": "paper",
+     "link": "https://arxiv.org/pdf/2302.07730",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "attention-rasbt",
+     "title": "Attention (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch16/ch16-part1-self-attention.ipynb",
+     "topics": [
+      "attention",
+      "transformer"
+     ]
+    },
+    {
+     "id": "simple-self-attention",
+     "title": "Simple Self-Attention",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1zrnOd6wE57gefw9VJMFDD_9LTzeng9D8?usp=sharing"
+    }
+   ]
+  },
+  "rl": {
+   "title": "Reinforcement Learning",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/rl/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/rl/rl-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "reinforcement-learning-essential-concepts-statquest",
+     "title": "Reinforcement Learning: Essential Concepts (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/Z-T0iJEXiwM?si=JofxUJWK3lEoKS1X",
+     "topics": [
+      "reinforcement-learning"
+     ],
+     "primary": true
+    },
+    {
+     "id": "reinforcement-learning-with-neural-networks-essential-concep",
+     "title": "Reinforcement Learning with Neural Networks: Essential Concepts (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/9hbQieQh7-o?si=4Dn5sYYUu4L1VliI",
+     "topics": [
+      "reinforcement-learning"
+     ],
+     "primary": true
+    },
+    {
+     "id": "d2l-chapter-17",
+     "title": "D2L - Chapter 17",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_reinforcement-learning/index.html",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "deep-rl-hdm",
+     "title": "Deep RL (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/rl/DQN.html",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "fca-chapter-13",
+     "title": "FCA - Chapter 13",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch13.html",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "rl-hdm",
+     "title": "RL (HdM)",
+     "kind": "reading",
+     "link": "https://hannibunny.github.io/mlbook/rl/reinforcement.html",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "alphago-the-movie",
+     "title": "AlphaGo - The Movie",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=WXuK6gekU1Y",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "harvard-cs50-1-09-57-1-38-24",
+     "title": "Harvard CS50 (1:09:57 - 1:38:24)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=4197s",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "i-trained-an-ai-to-play-balatro-using-reinforcement-learning",
+     "title": "I Trained an AI to Play Balatro Using Reinforcement Learning",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=ugayeFRp0FA",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "multi-agent-hide-and-seek",
+     "title": "Multi-Agent Hide and Seek",
+     "kind": "video",
+     "link": "https://youtu.be/kopoLzvh5jY?si=p8VVf6CjTam7h5J-",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "reinforcement-learning-with-neural-networks-mathematical-det",
+     "title": "Reinforcement Learning with Neural Networks: Mathematical Details (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/DVGmsnxB2UQ?si=l5tBufERnX3lWWD0",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "stanford-cs221-3",
+     "title": "Stanford CS221",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=HpaHTfY52RQ&list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2&index=20",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "alphago-karpathy",
+     "title": "AlphaGo (Karpathy)",
+     "kind": "blogpost",
+     "link": "https://karpathy.medium.com/alphago-in-context-c47718cb95a5",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "deep-rl-lilian",
+     "title": "Deep RL (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2018-05-05-drl-implementation/",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "multi-armed-bandit-lilian",
+     "title": "Multi-Armed Bandit (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2018-01-23-multi-armed-bandit/",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "rl-lilian",
+     "title": "RL (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "rl-rasbt",
+     "title": "RL (rasbt)",
+     "kind": "notebook",
+     "link": "https://github.com/rasbt/machine-learning-book/blob/main/ch19/ch19.ipynb",
+     "topics": [
+      "reinforcement-learning"
+     ]
+    },
+    {
+     "id": "rl-lunar-lander",
+     "title": "RL Lunar Lander",
+     "kind": "notebook",
+     "link": "https://colab.research.google.com/drive/1WtcWFv57EBsRTlk1_Zl0ammBHO1iG1LM?usp=sharing"
+    }
+   ]
+  },
+  "reasoning": {
+   "title": "Reasoning Models",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/reasoning/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/reasoning/reasoning-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "reasoning-models-and-deepseek-r1-from-scratch",
+     "title": "Reasoning Models and DeepSeek R1 from scratch",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=9knUUdoiVMQ",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ],
+     "primary": true
+    },
+    {
+     "id": "reinforcement-learning-with-human-feedback-rlhf-clearly-expl",
+     "title": "Reinforcement Learning with Human Feedback (RLHF), Clearly Explained!!! (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/qPN_XZcJf_s?si=RyAXbzOyi_DONTYA",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ],
+     "primary": true
+    },
+    {
+     "id": "the-big-llm-architecture-comparison-optional-but-highly-reco",
+     "title": "The Big LLM Architecture Comparison (Optional but highly recommended)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=rNlULI-zGcw",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ],
+     "primary": true
+    },
+    {
+     "id": "what-is-agentic-ai",
+     "title": "What is Agentic AI?",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=qu2guVRr2LM",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ],
+     "primary": true
+    },
+    {
+     "id": "d2l-section-11-7",
+     "title": "D2L - Section 11.7",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/transformer.html",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-5",
+     "title": "FCA - Section 8.5.5",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "pml-section-15-5",
+     "title": "PML - Section 15.5",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "3b1b",
+     "title": "3b1b",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-6",
+     "title": "Cornell CS4780",
+     "kind": "video",
+     "link": "https://youtu.be/Nu7VZeW5TaE?si=VvFyOFVWecFkuuSX",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "deep-dive-into-llms-like-chatgpt",
+     "title": "Deep Dive into LLMs like ChatGPT",
+     "kind": "video",
+     "link": "https://youtu.be/7xTGNNLPyMI?si=Q9SM5PiTCWLaA0t2",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "harvard-cs50-54-15-end",
+     "title": "Harvard CS50 (54:15 - end)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "transformers-statquest",
+     "title": "Transformers (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/zxQyTK8quyY?si=TfF6rH36dN7WcZdN",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "a-history-of-large-language-models",
+     "title": "A History of Large Language Models",
+     "kind": "blogpost",
+     "link": "https://gregorygundersen.com/blog/2025/10/01/large-language-models/",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "deepseek-alammar",
+     "title": "Deepseek (Alammar)",
+     "kind": "blogpost",
+     "link": "https://newsletter.languagemodels.co/p/the-illustrated-deepseek-r1",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "gpt3-alammar",
+     "title": "GPT3 (Alammar)",
+     "kind": "blogpost",
+     "link": "https://jalammar.github.io/how-gpt3-works-visualizations-animations/",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "llm-agents-lilian",
+     "title": "LLM Agents (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "llm-reasoning-maarten",
+     "title": "LLM Reasoning (Maarten)",
+     "kind": "blogpost",
+     "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-reasoning-llms",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "moe-maarten",
+     "title": "MoE (Maarten)",
+     "kind": "blogpost",
+     "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    }
+   ]
+  },
+  "agents": {
+   "title": "Agentic LLMs",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/agents/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/agents/agents-chapter-slides-notes.pdf"
+   },
+   "resources": [
+    {
+     "id": "reasoning-models-and-deepseek-r1-from-scratch",
+     "title": "Reasoning Models and DeepSeek R1 from scratch",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=9knUUdoiVMQ",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ],
+     "primary": true
+    },
+    {
+     "id": "reinforcement-learning-with-human-feedback-rlhf-clearly-expl",
+     "title": "Reinforcement Learning with Human Feedback (RLHF), Clearly Explained!!! (Statquest)",
+     "kind": "video",
+     "link": "https://youtu.be/qPN_XZcJf_s?si=RyAXbzOyi_DONTYA",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ],
+     "primary": true
+    },
+    {
+     "id": "the-big-llm-architecture-comparison-optional-but-highly-reco",
+     "title": "The Big LLM Architecture Comparison (Optional but highly recommended)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=rNlULI-zGcw",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ],
+     "primary": true
+    },
+    {
+     "id": "what-is-agentic-ai",
+     "title": "What is Agentic AI?",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=qu2guVRr2LM",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ],
+     "primary": true
+    },
+    {
+     "id": "d2l-section-11-7",
+     "title": "D2L - Section 11.7",
+     "kind": "reading",
+     "link": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/transformer.html",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "fca-section-8-5-5",
+     "title": "FCA - Section 8.5.5",
+     "kind": "reading",
+     "link": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "pml-section-15-5",
+     "title": "PML - Section 15.5",
+     "kind": "reading",
+     "link": "https://probml.github.io/pml-book/book1.html",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "3b1b",
+     "title": "3b1b",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "cornell-cs4780-6",
+     "title": "Cornell CS4780",
+     "kind": "video",
+     "link": "https://youtu.be/Nu7VZeW5TaE?si=VvFyOFVWecFkuuSX",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "deep-dive-into-llms-like-chatgpt",
+     "title": "Deep Dive into LLMs like ChatGPT",
+     "kind": "video",
+     "link": "https://youtu.be/7xTGNNLPyMI?si=Q9SM5PiTCWLaA0t2",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "harvard-cs50-54-15-end",
+     "title": "Harvard CS50 (54:15 - end)",
+     "kind": "video",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "transformers-statquest",
+     "title": "Transformers (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/zxQyTK8quyY?si=TfF6rH36dN7WcZdN",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "a-history-of-large-language-models",
+     "title": "A History of Large Language Models",
+     "kind": "blogpost",
+     "link": "https://gregorygundersen.com/blog/2025/10/01/large-language-models/",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "deepseek-alammar",
+     "title": "Deepseek (Alammar)",
+     "kind": "blogpost",
+     "link": "https://newsletter.languagemodels.co/p/the-illustrated-deepseek-r1",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "gpt3-alammar",
+     "title": "GPT3 (Alammar)",
+     "kind": "blogpost",
+     "link": "https://jalammar.github.io/how-gpt3-works-visualizations-animations/",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "llm-agents-lilian",
+     "title": "LLM Agents (Lilian)",
+     "kind": "blogpost",
+     "link": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "llm-reasoning-maarten",
+     "title": "LLM Reasoning (Maarten)",
+     "kind": "blogpost",
+     "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-reasoning-llms",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    },
+    {
+     "id": "moe-maarten",
+     "title": "MoE (Maarten)",
+     "kind": "blogpost",
+     "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts",
+     "topics": [
+      "agents",
+      "reasoning-models"
+     ]
+    }
+   ]
+  },
+  "review-02-01": {
+   "title": "Review 02-01",
+   "unit": 2,
+   "pages": {
+    "slides": "https://ai.williamtheisen.com/ai2ai/review-02-01/index-slides.html",
+    "pdf": "https://ai.williamtheisen.com/ai2ai/review-02-01/review-02-01-chapter-slides-notes.pdf"
+   },
+   "resources": []
+  },
+  "review-02-02": {
+   "title": "Review 02-02",
+   "unit": 2,
+   "pages": {},
+   "resources": []
+  }
+ },
+ "assignments": [
+  {
+   "id": "hw-01",
+   "kind": "notebook",
+   "title": "Homework 01",
+   "points": 5,
+   "due": "2027-01-27"
+  },
+  {
+   "id": "hw-02",
+   "kind": "notebook",
+   "title": "Homework 02",
+   "points": 5,
+   "due": "2027-02-03"
+  },
+  {
+   "id": "hw-03",
+   "kind": "notebook",
+   "title": "Homework 03",
+   "points": 5,
+   "due": "2027-02-17"
+  },
+  {
+   "id": "hw-04",
+   "kind": "notebook",
+   "title": "Homework 04",
+   "points": 5,
+   "due": "2027-02-24"
+  },
+  {
+   "id": "hw-05",
+   "kind": "notebook",
+   "title": "Homework 05",
+   "points": 5,
+   "due": "2027-03-17"
+  },
+  {
+   "id": "hw-06",
+   "kind": "notebook",
+   "title": "Homework 06",
+   "points": 5,
+   "due": "2027-03-24"
+  },
+  {
+   "id": "hw-07",
+   "kind": "notebook",
+   "title": "Homework 07",
+   "points": 5,
+   "due": "2027-04-05"
+  },
+  {
+   "id": "hw-08",
+   "kind": "notebook",
+   "title": "Homework 08",
+   "points": 5,
+   "due": "2027-04-19"
+  },
+  {
+   "id": "hw-09",
+   "kind": "notebook",
+   "title": "Homework 09",
+   "points": 5,
+   "due": "2027-04-21"
+  },
+  {
+   "id": "hw-10",
+   "kind": "notebook",
+   "title": "Homework 10",
+   "points": 5,
+   "due": "2027-05-03"
+  },
+  {
+   "id": "reading-01",
+   "kind": "reading",
+   "title": "Reading 01",
+   "points": 1,
+   "due": "2027-01-20",
+   "topics": [
+    "knn",
+    "dtree"
+   ]
+  },
+  {
+   "id": "reading-02",
+   "kind": "reading",
+   "title": "Reading 02",
+   "points": 1,
+   "due": "2027-01-27",
+   "topics": [
+    "linreg",
+    "optreg"
+   ]
+  },
+  {
+   "id": "reading-03",
+   "kind": "reading",
+   "title": "Reading 03",
+   "points": 1,
+   "due": "2027-02-03",
+   "topics": [
+    "perceptron",
+    "logreg"
+   ]
+  },
+  {
+   "id": "reading-04",
+   "kind": "reading",
+   "title": "Reading 04",
+   "points": 1,
+   "due": "2027-02-15",
+   "topics": [
+    "svm",
+    "clustering"
+   ]
+  },
+  {
+   "id": "reading-05",
+   "kind": "reading",
+   "title": "Reading 05",
+   "points": 1,
+   "due": "2027-02-22",
+   "topics": [
+    "pca",
+    "ensemble"
+   ]
+  },
+  {
+   "id": "reading-06",
+   "kind": "reading",
+   "title": "Reading 06",
+   "points": 1,
+   "due": "2027-03-17",
+   "topics": [
+    "eval"
+   ]
+  },
+  {
+   "id": "reading-07",
+   "kind": "reading",
+   "title": "Reading 07",
+   "points": 1,
+   "due": "2027-03-22",
+   "topics": [
+    "ffn",
+    "backprop"
+   ]
+  },
+  {
+   "id": "reading-08",
+   "kind": "reading",
+   "title": "Reading 08",
+   "points": 1,
+   "due": "2027-03-31",
+   "topics": [
+    "cnn"
+   ]
+  },
+  {
+   "id": "reading-09",
+   "kind": "reading",
+   "title": "Reading 09",
+   "points": 1,
+   "due": "2027-04-05",
+   "topics": [
+    "rnn"
+   ]
+  },
+  {
+   "id": "reading-10",
+   "kind": "reading",
+   "title": "Reading 10",
+   "points": 1,
+   "due": "2027-04-07",
+   "topics": [
+    "bptt"
+   ]
+  },
+  {
+   "id": "reading-11",
+   "kind": "reading",
+   "title": "Reading 11",
+   "points": 1,
+   "due": "2027-04-12",
+   "topics": [
+    "attention"
+   ]
+  },
+  {
+   "id": "reading-12",
+   "kind": "reading",
+   "title": "Reading 12",
+   "points": 1,
+   "due": "2027-04-14",
+   "topics": [
+    "transformer"
+   ]
+  },
+  {
+   "id": "reading-13",
+   "kind": "reading",
+   "title": "Reading 13",
+   "points": 1,
+   "due": "2027-04-19",
+   "topics": [
+    "rl"
+   ]
+  },
+  {
+   "id": "reading-14",
+   "kind": "reading",
+   "title": "Reading 14",
+   "points": 1,
+   "due": "2027-04-21",
+   "topics": [
+    "reasoning"
+   ]
+  },
+  {
+   "id": "reading-15",
+   "kind": "reading",
+   "title": "Reading 15",
+   "points": 1,
+   "due": "2027-04-26",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "packet-01",
+   "kind": "packet",
+   "title": "Practice Packet 01",
+   "due": "2027-03-15"
+  },
+  {
+   "id": "packet-02",
+   "kind": "packet",
+   "title": "Practice Packet 02",
+   "due": "2027-05-05"
+  }
+ ],
+ "exams": [
+  {
+   "name": "Exam 01",
+   "date": "2027-03-15",
+   "topics": [
+    "hdd",
+    "knn",
+    "dtree",
+    "linreg",
+    "optreg",
+    "perceptron",
+    "logreg",
+    "svm",
+    "clustering",
+    "pca",
+    "ensemble"
+   ],
+   "units": [
+    1
+   ]
+  },
+  {
+   "name": "Exam 02",
+   "date": "2027-05-05",
+   "topics": [
+    "eval",
+    "ffn",
+    "backprop",
+    "cnn",
+    "rnn",
+    "bptt",
+    "attention",
+    "transformer",
+    "rl",
+    "reasoning",
+    "agents",
+    "review-02-01",
+    "review-02-02"
+   ],
+   "units": [
+    2
+   ]
+  }
+ ]
+}
