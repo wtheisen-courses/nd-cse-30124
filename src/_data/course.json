@@ -1526,8 +1526,8 @@
   "gradient-descent": {
    "title": "Gradient Descent",
    "unit": 1,
-   "resources": [],
-   "pages": {}
+   "pages": {},
+   "resources": []
   },
   "svm": {
    "title": "Support Vector Machines",
